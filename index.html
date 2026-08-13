@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Website</title>
+
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        /* ID Selector */
+        #title {
+            background-color: #2874f0;
+            color: white;
+            padding: 20px;
+            margin: 0;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #222;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffcc00;
+        }
+
+        /* Section Selector */
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        /* ID Selectors */
+        #about {
+            border-left: 6px solid #2874f0;
+        }
+
+        #features {
+            border-left: 6px solid #28a745;
+        }
+
+        #products {
+            border-left: 6px solid #ff9800;
+        }
+
+        /* Heading Selector */
+        h2 {
+            color: #2874f0;
+        }
+
+        /* List Selector */
+        ul {
+            line-height: 2;
+        }
+
+        li {
+            color: #444;
+        }
+
+        /* Table Selector */
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 15px;
+        }
+
+        /* Class Selector */
+        .product {
+            background-color: #ffffff;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .product:hover {
+            background-color: #fff3e0;
+            border-color: #ff9800;
+        }
+
+        /* Image Selector */
+        .product img {
+            width: 150px;
+            height: 200px;
+            object-fit: contain;
+        }
+
+        /* Product Name */
+        .product h4 {
+            color: #333;
+            font-size: 16px;
+        }
+
+        /* Price Class Selector */
+        .price {
+            color: #e53935;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* Button */
+        .buy-btn {
+            background-color: #ff9800;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .buy-btn:hover {
+            background-color: #e65100;
+        }
+
+        /* Footer ID Selector */
+        #footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin: 0;
+        }
+
+        #footer h2 {
+            color: #ffcc00;
+        }
+
+        #footer p {
+            color: #ddd;
+        }
+    </style>
+</head>
+
+<body>
+
+    <center>
+        <h1 id="title">Shopping</h1>
+    </center>
+
+    <nav>
+        <a href="#about">About Us</a>
+        <a href="#features">Features</a>
+        <a href="#products">Products</a>
+        <a href="#footer">Footer</a>
+    </nav>
+
+    <!-- About Us -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            Welcome to our shopping website! We offer the latest
+            smartphones at competitive prices.
+        </p>
+    </section>
+
+    <!-- Features -->
+    <section id="features">
+        <h2>Features</h2>
+
+        <ul>
+            <li>Wide range of products</li>
+            <li>Secure payment options</li>
+            <li>Fast shipping</li>
+            <li>Excellent customer service</li>
+        </ul>
+    </section>
+
+    <!-- Products -->
+    <section id="products">
+
+        <center>
+            <h2>Available Products</h2>
+        </center>
+
+        <table>
+            <tr>
+
+                <td class="product">
+                    <img src="https://in.static.webuy.com/product_images/Phones/Phones%20iPhone/SAPPI15128GPINUNLA_l.jpg"
+                         alt="iPhone 15">
+                    <h4>Apple iPhone 15 Pink (128 GB)</h4>
+                    <p class="price">$999.99</p>
+                    <button class="buy-btn">Buy Now</button>
+                </td>
+
+                <td class="product">
+                    <img src="https://in.static.webuy.com/product_images/Phones/Phones%20iPhone/SAPPI15128GPINUNLA_l.jpg"
+                         alt="iPhone 15">
+                    <h4>Apple iPhone 15 Pink (128 GB)</h4>
+                    <p class="price">$999.99</p>
+                    <button class="buy-btn">Buy Now</button>
+                </td>
+
+                <td class="product">
+                    <img src="https://in.static.webuy.com/product_images/Phones/Phones%20iPhone/SAPPI15128GPINUNLA_l.jpg"
+                         alt="iPhone 15">
+                    <h4>Apple iPhone 15 Pink (128 GB)</h4>
+                    <p class="price">$999.99</p>
+                    <button class="buy-btn">Buy Now</button>
+                </td>
+
+                <td class="product">
+                    <img src="https://in.static.webuy.com/product_images/Phones/Phones%20iPhone/SAPPI15128GPINUNLA_l.jpg"
+                         alt="iPhone 15">
+                    <h4>Apple iPhone 15 Pink (128 GB)</h4>
+                    <p class="price">$999.99</p>
+                    <button class="buy-btn">Buy Now</button>
+                </td>
+
+                <td class="product">
+                    <img src="https://in.static.webuy.com/product_images/Phones/Phones%20iPhone/SAPPI15128GPINUNLA_l.jpg"
+                         alt="iPhone 15">
+                    <h4>Apple iPhone 15 Pink (128 GB)</h4>
+                    <p class="price">$999.99</p>
+                    <button class="buy-btn">Buy Now</button>
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td class="product">
+                    <img src="https://in.static.webuy.com/product_images/Phones/Phones%20iPhone/SAPPI15128GPINUNLA_l.jpg"
+                         alt="iPhone 15">
+                    <h4>Apple iPhone 15 Pink (128 GB)</h4>
+                    <p class="price">$999.99</p>
+                    <button class="buy-btn">Buy Now</button>
+                </td>
+
+                <td class="product">
+                    <img src="https://in.static.webuy.com/product_images/Phones/Phones%20iPhone/SAPPI15128GPINUNLA_l.jpg"
+                         alt="iPhone 15">
+                    <h4>Apple iPhone 15 Pink (128 GB)</h4>
+                    <p class="price">$999.99</p>
+                    <button class="buy-btn">Buy Now</button>
+                </td>
+
+                <td class="product">
+                    <img src="https://in.static.webuy.com/product_images/Phones/Phones%20iPhone/SAPPI15128GPINUNLA_l.jpg"
+                         alt="iPhone 15">
+                    <h4>Apple iPhone 15 Pink (128 GB)</h4>
+                    <p class="price">$999.99</p>
+                    <button class="buy-btn">Buy Now</button>
+                </td>
+
+                <td class="product">
+                    <img src="https://in.static.webuy.com/product_images/Phones/Phones%20iPhone/SAPPI15128GPINUNLA_l.jpg"
+                         alt="iPhone 15">
+                    <h4>Apple iPhone 15 Pink (128 GB)</h4>
+                    <p class="price">$999.99</p>
+                    <button class="buy-btn">Buy Now</button>
+                </td>
+
+                <td class="product">
+                    <img src="https://in.static.webuy.com/product_images/Phones/Phones%20iPhone/SAPPI15128GPINUNLA_l.jpg"
+                         alt="iPhone 15">
+                    <h4>Apple iPhone 15 Pink (128 GB)</h4>
+                    <p class="price">$999.99</p>
+                    <button class="buy-btn">Buy Now</button>
+                </td>
+
+            </tr>
+        </table>
+
+    </section>
+
+    <!-- Footer -->
+    <section id="footer">
+        <h2>Address</h2>
+        <p>KPHB, Hyderabad, Telangana</p>
+        <p>&copy; 2026 Shopping Website. All rights reserved.</p>
+    </section>
+
+</body>
+</html>
